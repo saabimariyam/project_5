@@ -1,0 +1,46 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>quiz</title>
+
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+    <div class="container">
+        <h3>What is the capital of France?</h3>
+
+        <div class="content">
+
+            <label>
+                <input type="radio" name="answer" value="london">London
+            </label>
+
+            <label>
+                <input type="radio" name="answer" value="paris">Paris
+            </label>
+
+            <label>
+                <input type="radio" name="answer" value="rome">Rome
+            </label>
+
+            <label>
+                <input type="radio" name="answer" value="berlin">Berlin
+            </label>
+
+            <button type="submit" onclick="checkAnswer()">Submit</button>
+
+        </div>
+
+        <p id="result"></p>
+
+    </div>
+
+    <script src="script.js"></script>
+
+</body>
+
+</html>
